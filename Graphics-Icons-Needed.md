@@ -24,3 +24,9 @@ This is a list of icons/graphics needed. Currently, AireOS is using publicly ava
 * Battery 25% Charging
 * Battery 10% Charging
 * Battery 0%/Empty Charging
+* Wifi Icon (including .ico)
+* Wifi Full (4) Bars
+* Wifi 3 bars
+* Wifi 2 Bars
+* Wifi 1 bar
+* Wifi no bars
